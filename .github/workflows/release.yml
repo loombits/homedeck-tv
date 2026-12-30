@@ -1,0 +1,20 @@
+# A version tag (v1.2.3) makes a draft release. The signed APK is added by hand before it is published,
+# because the signing key never leaves the maintainer's PC.
+name: Draft release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft --verify-tag --title "HomeDeck ${TAG#v}"

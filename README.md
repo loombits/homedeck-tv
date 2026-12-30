@@ -40,14 +40,16 @@ Other Android TV boxes may work, but they aren't tested.
 
 ## Install
 
-1. Get the APK: build it (below), or download it from **Releases** if there is one.
+1. Download `HomeDeck-x.y.z.apk` and **Source code (zip)** from the
+   [latest release](https://github.com/loombits/homedeck-tv/releases/latest). The same APK works on the Shield and Fire TV; the
+   `tools` folder for step 4 is in the zip. You can also [build it](#build-it) yourself.
 2. On the TV, turn on ADB debugging and note the TV's IP address.
    - **Shield:** Settings > Device Preferences > About, press OK on **Build** 7 times. Then Developer options > Network debugging.
    - **Fire TV:** Settings > My Fire TV > About, press OK on the device name 7 times. Then Developer Options > ADB debugging.
 3. On the PC, use your TV's address in place of `192.168.1.50`:
    ```powershell
    adb connect 192.168.1.50
-   adb install HomeDeck.apk
+   adb install HomeDeck-1.5.6.apk
    ```
 4. Make it the home screen, from the `tools` folder:
    ```powershell

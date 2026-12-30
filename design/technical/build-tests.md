@@ -147,3 +147,8 @@ settings screen, first run, effects, weather sky), with shared fakes in `helpers
 - `tools/make_icons.py` renders them with `resvg_py` (+ Pillow) into the mipmap densities, the adaptive
   icon (white house foreground in the 66% safe zone, #4C8DFF background) and `drawable-xhdpi/banner.png`.
   Rerun it after editing either SVG.
+
+## GitHub release
+
+Pushing a tag such as `v1.5.6` runs `.github/workflows/release.yml`, which makes a draft release. Add the signed
+`output/HomeDeck-x.y.z.apk` to the draft, then publish it. The signing key stays on the PC and is never given to GitHub.

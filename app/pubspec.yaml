@@ -3,7 +3,7 @@ description: "HomeDeck - an Apple TV-style home screen for Android TV and Fire T
 publish_to: 'none'
 
 # major.minor.patch+build. The build number goes up on every build (design/technical/build-tests.md).
-version: 1.5.6+22
+version: 1.5.6+23
 
 environment:
   sdk: ^3.12.2
