@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown in the TV's accessibility settings for the Fire TV Home catcher. -->
+    <string name="catcher_label">HomeDeck Home catcher</string>
+    <string name="catcher_description">Opens HomeDeck when Amazon\'s home screen appears. It only learns that Amazon\'s home screen has opened: it cannot read the screen, see remote button presses or send anything anywhere.</string>
+</resources>

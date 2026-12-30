@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180"><!-- HomeDeck Android TV banner (320x180): concept 4 house-of-apps mark + wordmark on dark navy -->
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2A47"/><stop offset="1" stop-color="#0E1828"/></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C98FF"/><stop offset="1" stop-color="#3A78E8"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#bg)"/>
+<g transform="translate(22 38) scale(0.40625)">
+<rect x="10" y="10" width="236" height="236" rx="22" fill="url(#tile)"/>
+<path d="M128 40 L218 118 H196 V206 a10 10 0 0 1 -10 10 H70 a10 10 0 0 1 -10 -10 V118 H38 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+<g fill="#3A78E8"><rect x="94" y="128" width="31" height="31" rx="7"/><rect x="131" y="128" width="31" height="31" rx="7"/><rect x="94" y="165" width="31" height="31" rx="7"/><rect x="131" y="165" width="31" height="31" rx="7"/></g></g>
+<text x="132" y="101" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#FFFFFF">HomeDeck</text>
+</svg>

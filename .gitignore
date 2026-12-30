@@ -1,0 +1,19 @@
+
+# Never in Git: signing keys, secrets, local data, build output
+*.jks
+*.keystore
+*.pfx
+*.pem
+key.properties
+local.properties
+.env
+.env.*
+*.log
+.dart_tool/
+.gradle/
+.kotlin/
+/output/
+/app/build/
+
+# The release key made by tools/build.ps1
+/tools/keystore/

@@ -1,0 +1,40 @@
+name: homedeck
+description: "HomeDeck - an Apple TV-style home screen for Android TV and Fire TV."
+publish_to: 'none'
+
+# major.minor.patch+build. The build number goes up on every build (design/technical/build-tests.md).
+version: 1.5.6+22
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.4.3
+  package_info_plus: ^10.2.2
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/Inter-OFL.txt
+    - assets/christmas/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600

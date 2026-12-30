@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fire TV Home catcher: only window changes from Amazon's home screen. Cannot read the screen and
+     cannot see key presses (no key-event filtering flags). design/technical/manifest-permissions.md -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:packageNames="com.amazon.tv.launcher"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:notificationTimeout="100"
+    android:description="@string/catcher_description" />
