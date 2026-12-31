@@ -166,14 +166,14 @@ void main() {
     await unmount(tester);
   });
 
-  testWidgets('Auto is Christmas in December and the original sky otherwise', (tester) async {
+  testWidgets('Auto is Christmas in December and January and the original sky otherwise', (tester) async {
     expect(HomeTheme.of(ThemeChoice.auto, DateTime(2026, 12, 20)), HomeTheme.christmas);
-    expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 1, 2)), HomeTheme.original);
+    expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 2, 2)), HomeTheme.original);
     fakeChristmasPictures();
     await pumpSky(tester, theme: ThemeChoice.auto);
-    final december = DateTime.now().month == DateTime.december;
-    expect(find.byType(ChristmasView), december ? findsOneWidget : findsNothing);
-    expect(find.byType(SkyView), december ? findsNothing : findsOneWidget);
+    final christmas = HomeTheme.of(ThemeChoice.auto, DateTime.now()) == HomeTheme.christmas;
+    expect(find.byType(ChristmasView), christmas ? findsOneWidget : findsNothing);
+    expect(find.byType(SkyView), christmas ? findsNothing : findsOneWidget);
     await unmount(tester);
   });
 

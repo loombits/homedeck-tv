@@ -26,7 +26,7 @@ HomeHarness harness(WidgetTester tester, DeviceType device, {MotionMode? motion}
   ],
   layout: LayoutState(dock: ['a1', 'a2'], order: ['g1']),
   device: device,
-  // The original sky, whatever today's date (Auto would show Christmas Wonderland in December).
+  // The original sky, whatever today's date (Auto would show Christmas Wonderland in December and January).
   settings: AppSettings(firstRunDone: true, motion: motion, theme: ThemeChoice.original),
 );
 

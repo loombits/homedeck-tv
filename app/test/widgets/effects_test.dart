@@ -23,7 +23,7 @@ HomeHarness harness(WidgetTester tester, {DeviceType device = DeviceType.shield,
   ],
   layout: LayoutState(dock: ['a1', 'a2', 'a3'], order: ['g1', 'g2', 'g3']),
   device: device,
-  // The original sky, whatever today's date (Auto would show Christmas Wonderland in December).
+  // The original sky, whatever today's date (Auto would show Christmas Wonderland in December and January).
   settings: settings ?? const AppSettings(firstRunDone: true, theme: ThemeChoice.original),
 );
 

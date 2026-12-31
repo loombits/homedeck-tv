@@ -16,7 +16,7 @@ import '../sky/weather_sky.dart';
 import 'christmas_assets.dart';
 import 'christmas_painter.dart';
 
-/// Christmas Wonderland: the home screen's background in December (Settings → Theme). Same inputs and
+/// Christmas Wonderland: the home screen's background in December and January (Settings → Theme). Same inputs and
 /// rules as [WeatherSky]: the weather and time of day from [weatherProvider] and the clock, Full motion
 /// or a still frame, the light tier on Fire TV, held still while the grid is open.
 class ChristmasSky extends ConsumerWidget {

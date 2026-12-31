@@ -63,7 +63,7 @@ Future<Map<String, Object?>?> _read(File file) async {
 const _maxJson = 64 * 1024;
 
 /// The home screen's sky full screen at the full tier, without the home shade or any tiles: the
-/// original [SkyView] or, when Settings → Theme gives Christmas at this moment (Auto in December),
+/// original [SkyView] or, when Settings → Theme gives Christmas at this moment (Auto in December and January),
 /// [ChristmasView]. The scene follows the clock (sunrise, sunset, night) with the saved [reading].
 /// Moves unless Motion effects is Reduced or the system turns animations off (then a still frame).
 class ScreensaverSky extends ConsumerWidget {

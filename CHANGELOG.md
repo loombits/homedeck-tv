@@ -1,5 +1,9 @@
 # Changes
 
+## 1.5.7
+
+- Auto now keeps the Christmas theme until the end of January.
+
 ## 1.5.6
 
 First public version.

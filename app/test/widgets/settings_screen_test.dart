@@ -157,7 +157,7 @@ void main() {
     final home = await openSettings(tester);
     await enter(home, 'Theme', shieldSections);
     expect(find.text('Auto'), findsOneWidget);
-    expect(find.textContaining('Christmas Wonderland in December'), findsOneWidget);
+    expect(find.textContaining('Christmas Wonderland in December and January'), findsOneWidget);
     await home.press(ok);
     expect(home.settings.theme, ThemeChoice.original);
     expect(find.text('Original'), findsOneWidget);

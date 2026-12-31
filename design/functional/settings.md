@@ -43,8 +43,8 @@
 
 Added in 1.5.0. Which sky the home screen shows; one row, OK steps through:
 
-- **Auto** (the default): Christmas Wonderland for all of December (from midnight on 1 December to
-  midnight on 1 January, local time), the original weather sky the rest of the year. It changes on
+- **Auto** (the default): Christmas Wonderland in December and January (from midnight on 1 December to
+  midnight on 1 February, local time), the original weather sky the rest of the year. It changes on
   the minute, with no restart.
 - **Original:** the original weather sky all year.
 - **Christmas:** Christmas Wonderland all year.

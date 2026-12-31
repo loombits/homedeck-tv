@@ -7,7 +7,7 @@ import 'christmas/christmas_sky.dart';
 import 'sky/weather_sky.dart';
 
 /// The home screen's background: the original weather sky or Christmas Wonderland, from Settings → Theme
-/// (Auto: Christmas Wonderland in December).
+/// (Auto: Christmas Wonderland in December and January).
 class HomeBackground extends ConsumerWidget {
   const HomeBackground({super.key, this.paused = false});
 

@@ -32,7 +32,7 @@ final motionModeProvider = Provider<MotionMode>(
 final motionEffectsProvider = Provider<MotionEffects>((ref) => MotionEffects.of(ref.watch(motionModeProvider)));
 
 /// The home screen's sky now: from Settings → Theme and the clock, so Auto changes at midnight on
-/// 1 December and 1 January without a restart.
+/// 1 December and 1 February without a restart.
 final homeThemeProvider = Provider<HomeTheme>((ref) {
   final choice = ref.watch(settingsProvider.select((s) => s.theme));
   if (choice != ThemeChoice.auto) return HomeTheme.of(choice, DateTime.now());

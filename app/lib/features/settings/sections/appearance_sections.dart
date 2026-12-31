@@ -42,7 +42,7 @@ final wallpaperSection = SettingsSection('Wallpaper', (c) {
   ];
 });
 
-/// Settings → Theme: the home screen sky. Auto: Christmas Wonderland in December, the original sky the
+/// Settings → Theme: the home screen sky. Auto: Christmas Wonderland in December and January, the original sky the
 /// rest of the year (design/functional/settings.md).
 final themeSection = SettingsSection('Theme', (c) {
   final choice = c.settings.theme;
@@ -51,7 +51,7 @@ final themeSection = SettingsSection('Theme', (c) {
       'Theme',
       value: choice.label,
       detail: switch (choice) {
-        ThemeChoice.auto => 'Christmas Wonderland in December, the original sky the rest of the year',
+        ThemeChoice.auto => 'Christmas Wonderland in December and January, otherwise the original sky',
         ThemeChoice.original => 'The original weather sky all year',
         ThemeChoice.christmas => 'Christmas Wonderland all year',
       },

@@ -88,7 +88,7 @@ vignette.
 
 ### Christmas Wonderland (1.5.0)
 
-The home screen's background in December (Settings → Theme, Auto), or all year when Theme is
+The home screen's background in December and January (Settings → Theme, Auto), or all year when Theme is
 Christmas. Paper-cut village pictures (made for HomeDeck with Google Gemini; one for day
 and golden hour, one for night), still, with everything that moves drawn over them. Same inputs and
 rules as the weather sky: the same weather and time of day, Full motion or a still frame, the light

@@ -36,7 +36,7 @@
 ## Weather sky hosting (1.2.0)
 
 - **Theme (1.5.2):** the screensaver follows Settings → Theme (`settings.theme` from `settings.json`,
-  `HomeTheme.of(theme, now)`, so Auto is Christmas Wonderland all December). Christmas is
+  `HomeTheme.of(theme, now)`, so Auto is Christmas Wonderland in December and January). Christmas is
   `ChristmasView(fullScreen: true)`: the village picture fills the screen as it is (no 1.2x zoom, no
   plain band below 900 px, rain and snow fall to the bottom edge). The original sky keeps its 1.2x
   zoom from the top so its land reaches the bottom edge.

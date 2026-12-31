@@ -4,12 +4,14 @@ import 'package:homedeck/domain/home_theme.dart';
 
 void main() {
   group('HomeTheme.of', () {
-    test('Auto: Christmas Wonderland for all of December, the original sky the rest of the year', () {
+    test('Auto: Christmas Wonderland from 1 December to 31 January, the original sky the rest of the year', () {
       expect(HomeTheme.of(ThemeChoice.auto, DateTime(2026, 11, 30, 23, 59)), HomeTheme.original);
       expect(HomeTheme.of(ThemeChoice.auto, DateTime(2026, 12, 1)), HomeTheme.christmas);
       expect(HomeTheme.of(ThemeChoice.auto, DateTime(2026, 12, 25, 12)), HomeTheme.christmas);
       expect(HomeTheme.of(ThemeChoice.auto, DateTime(2026, 12, 31, 23, 59)), HomeTheme.christmas);
-      expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 1, 1)), HomeTheme.original);
+      expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 1, 1)), HomeTheme.christmas);
+      expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 1, 31, 23, 59)), HomeTheme.christmas);
+      expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 2, 1)), HomeTheme.original);
       expect(HomeTheme.of(ThemeChoice.auto, DateTime(2027, 7, 4)), HomeTheme.original);
     });
 

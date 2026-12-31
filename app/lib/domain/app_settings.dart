@@ -71,8 +71,8 @@ enum ScreensaverChoice {
       : animation;
 }
 
-/// Settings → Theme: which home screen sky shows. Auto shows Christmas Wonderland for all of December
-/// and the original weather sky the rest of the year; Original and Christmas always show that one.
+/// Settings → Theme: which home screen sky shows. Auto shows Christmas Wonderland in December and
+/// January and the original weather sky the rest of the year; Original and Christmas always show that one.
 /// Stored as "auto" / "original" / "christmas".
 enum ThemeChoice {
   auto('Auto'),

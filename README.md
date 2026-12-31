@@ -7,7 +7,7 @@ No ads, no account, no tracking.
 
 ## Two themes
 
-The sky follows the time of day and, if you set a city, your weather. **Auto** shows Christmas in December and Original for
+The sky follows the time of day and, if you set a city, your weather. **Auto** shows Christmas in December and January, and Original for
 the rest of the year, or you can pick one.
 
 | | Day | Night |
@@ -49,7 +49,7 @@ Other Android TV boxes may work, but they aren't tested.
 3. On the PC, use your TV's address in place of `192.168.1.50`:
    ```powershell
    adb connect 192.168.1.50
-   adb install HomeDeck-1.5.6.apk
+   adb install HomeDeck-1.5.7.apk
    ```
 4. Make it the home screen, from the `tools` folder:
    ```powershell
@@ -78,7 +78,7 @@ flutter build apk --release
 ```
 
 The APK is `app/build/app/outputs/flutter-apk/app-release.apk`, signed with your debug key. For your own release key, use
-`tools/build.ps1 -Version 1.5.6`. It makes a key in `tools/keystore` the first time. Keep that folder private and backed up.
+`tools/build.ps1 -Version 1.5.7`. It makes a key in `tools/keystore` the first time. Keep that folder private and backed up.
 
 It's a Flutter app with a small Kotlin layer. How it works: [functional design](design/functional.md),
 [technical design](design/technical.md).
